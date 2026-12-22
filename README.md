@@ -1,8 +1,8 @@
-# personal_website
+# Samir_Pahari
 
 Personal website of Samir Pahari. A single-file site (`index.html`) plus `assets/` (headshot, CV PDF, link-preview image). Everything on the page is rendered from one `DATA` object; the map geometry and the Leaflet library are inlined at build time, so the site has no CDN dependency.
 
-Live at https://samirpahari91.github.io/personal_website/ · `https://samirpahari91.github.io/personal_website/#cv` opens the plain CV directly (also the **R** key).
+Live at https://samirpahari91.github.io/Samir_Pahari/ · `https://samirpahari91.github.io/Samir_Pahari/#cv` opens the plain CV directly (also the **R** key).
 
 ## Updating content
 Open `index.html`, find `const DATA = {` and edit the record (education, research, jobs, talks, awards, places, milestones, spans, Q&A answers). Replace `assets/Samir_Pahari_CV.pdf` with a new CV. Commit; GitHub Pages redeploys in about a minute.
