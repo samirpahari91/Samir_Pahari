@@ -1533,7 +1533,7 @@ const DATA = {
       { k: "ok",   m: "invited guest · Google | Ohio State partnership announcement · presented geoai-datacubes", feat: "EO datacubes" },
       { k: "fit",  m: "Python HEC-RAS 2D geometry preprocessing · mesh + hydraulic property tables · within 0.01 ft of HEC-RAS · Linux HPC", feat: "HEC-RAS 2D" },
       { k: "ok",   m: "lightning talk · GIS Day 2026 · geology-aware, neighborhood-based deep learning for flood susceptibility" },
-      { k: "fit",  m: "attended AGU26 · AGU Annual Meeting 2026 · Moscone Center, San Francisco", feat: "AGU" } ] }
+      { k: "ok",   m: "poster · AGU26 San Francisco · NH51D-2064 · bedrock geology in deep-learning flood susceptibility", feat: "AGU" } ] }
   ],
 
   // Coming up. Shown as a pop-up in the training window, a hollow marker on the forecast part of the loss curve,
@@ -1546,7 +1546,7 @@ const DATA = {
   // Recent highlights for the Dispatch panel beside the bio (newest first). `when` is YYYY-MM or YYYY-MM-DD.
   // Finished `upcoming` items also appear there as "just happened" for 3 weeks after they end.
   recent: [
-    { when: "2026-12-11", kind: "conference", title: "Attended AGU26, the AGU Annual Meeting 2026", where: "Moscone Center, San Francisco · 7–11 December" },
+    { when: "2026-12-11", kind: "talk", title: "Poster at AGU26: bedrock geology in deep-learning flood susceptibility", where: "NH51D-2064 · Moscone Center, San Francisco" },
     { when: "2026-11-18", kind: "talk", title: "Lightning talk at GIS Day 2026", where: "Research Commons, The Ohio State University" },
     { when: "2026-11", kind: "paper", title: "Flood-susceptibility paper accepted", where: "Discover Hazards · in press" },
     { when: "2026-10", kind: "talk", title: "Presented geoai-datacubes for the BuckAI Observatory", where: "Google | Ohio State partnership announcement" }
@@ -1576,6 +1576,7 @@ const DATA = {
         { k: "research", t: "Python HEC-RAS 2D geometry preprocessing", s: "matches HEC-RAS within 0.01 ft · automated 2D flood modeling on Linux HPC" },
         { k: "talk",     t: "geoai-datacubes presented at the Google | Ohio State partnership announcement", s: "October 2026 · 39 missions, one datacube" },
         { k: "talk",     t: "Lightning talk at GIS Day 2026", s: "November 2026 · geology-aware deep learning for flood susceptibility" },
+        { k: "talk",     t: "AGU26 poster, San Francisco", s: "December 2026 · NH51D-2064 · bedrock geology in deep-learning flood susceptibility" },
         { k: "teaching", t: "Graduate Teaching Assistant", s: "School of Earth Sciences" }
       ] }
   ],
@@ -1604,7 +1605,7 @@ const DATA = {
     { y: 2026.73, type: "award",  label: "AWS Research Day, The Ohio State University" },
     { y: 2026.75, type: "talk",   label: "Invited guest, Google | Ohio State announcement: presented geoai-datacubes" },
     { y: 2026.88, type: "talk",   label: "GIS Day 2026 lightning talk: geology-aware deep learning for flood susceptibility" },
-    { y: 2026.94, type: "award",  label: "Attended AGU26, San Francisco" }
+    { y: 2026.94, type: "talk",   label: "AGU26 poster, San Francisco (NH51D-2064)" }
   ],
 
   // Spans for the experience timeline (decimal years; end null = ongoing).
@@ -1633,7 +1634,7 @@ const DATA = {
       body: "I'm developing an independent Python implementation of HEC-RAS 2D geometry preprocessing: mesh generation and the hydraulic property tables HEC-RAS builds for every cell and face. It reproduces HEC-RAS results to within 0.01 ft, which means 2D flood models can be built and run automatically on Linux HPC clusters, without the HEC-RAS GUI or Windows.",
       tools: ["Python", "HEC-RAS 2D", "2D mesh generation", "Linux / HPC", "LiDAR / DEM"], fig: "mesh" },
     { short: "Flood DL", title: "Geology-aware deep learning for flood susceptibility",
-      body: "Patch-based convolutional networks trained on the North Fork Kentucky River basin, a confined Appalachian watershed hit by the catastrophic July 2022 floods. Inputs: LiDAR-derived DEM and geomorphic indices, Sentinel-2 land cover and NDVI, soil properties and PRISM rainfall; the geology-aware design conditions the model on bedrock and landform context rather than treating terrain as texture. Presented at AGU25 and the Kentucky GIS Conference; accepted for publication in Discover Hazards (2026).",
+      body: "Patch-based convolutional networks trained on the North Fork Kentucky River basin, a confined Appalachian watershed hit by the catastrophic July 2022 floods. Inputs: LiDAR-derived DEM and geomorphic indices, Sentinel-2 land cover and NDVI, soil properties and PRISM rainfall; the geology-aware design conditions the model on bedrock and landform context rather than treating terrain as texture. Presented at AGU25, AGU26 and the Kentucky GIS Conference; accepted for publication in Discover Hazards (2026).",
       tools: ["Deep learning (CNN)", "Python", "ArcGIS Pro", "LiDAR / DEM", "Sentinel-2", "PRISM", "Remote sensing", "Machine learning"], fig: "cnn" },
     { short: "Datacubes", title: "Multi-mission Earth-observation datacubes (geoai-datacubes)",
       body: "I contribute to and help maintain geoai-datacubes, the BuckAI Observatory's open-source pipeline that retrieves and harmonizes imagery from 39 satellite missions, each with its own bands, resolution, grid and provider, into aligned datacubes ready for visualization and baseline ML. The goal is to collapse the weeks researchers spend on data preparation into a sentence.",
@@ -1651,6 +1652,8 @@ const DATA = {
       venue: "Pahari, S., Gani, N.D., Singh, M. & Aham, V. (2026). Discover Hazards (in press). doi:10.1007/s44475-026-00077-6" },
     { status: "published", title: "Soil Loss Analysis of North Fork Kentucky River Basin Utilizing the Revised Universal Soil Loss Equation (RUSLE)",
       venue: "Pahari, S. & Gani, N.D. (2025). Journal of the Kentucky Academy of Science, 86(1), 1–15.", url: "https://doi.org/10.3101/KYAC-86-01-01" },
+    { status: "abstract", title: "Beyond Terrain: Assessing Bedrock Geology in Deep-Learning Flood Susceptibility Mapping, Eastern Kentucky",
+      venue: "Pahari, S., Gani, N.D. & Moortgat, J. (2026). AGU26, San Francisco. Poster NH51D-2064.", url: "https://agu.confex.com/agu/agu26/meetingapp.cgi/Paper/2096811" },
     { status: "abstract", title: "Advancing Flood Susceptibility Prediction with Deep Learning in North Fork Kentucky River Basin, Eastern Kentucky",
       venue: "Pahari, S. & Gani, N.D. (2025). AGU25, New Orleans. Poster H21Y.", url: "https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1902919" }
   ],
@@ -1658,7 +1661,7 @@ const DATA = {
   jobs: [
     { id: "osu", short: "Ohio State", when: "Aug 2026 → present", where: "Columbus, OH", title: "Graduate Teaching Assistant · PhD researcher", org: "School of Earth Sciences, The Ohio State University · BuckAI Observatory",
       bullets: ["Developing an independent Python implementation of HEC-RAS 2D geometry preprocessing (mesh generation and hydraulic property tables) that reproduces HEC-RAS results to within 0.01 ft, enabling automated 2D flood modeling on Linux HPC without the HEC-RAS GUI or Windows.",
-                "Research in the BuckAI Observatory lab (advisor Dr. Joachim Moortgat) on GeoAI and Earth-observation pipelines; presented geoai-datacubes at the Google | Ohio State partnership announcement and gave a lightning talk at GIS Day 2026 (Research Commons).",
+                "Research in the BuckAI Observatory lab (advisor Dr. Joachim Moortgat) on GeoAI and Earth-observation pipelines; presented geoai-datacubes at the Google | Ohio State partnership announcement, gave a lightning talk at GIS Day 2026 (Research Commons) and presented a poster at AGU26 (NH51D-2064).",
                 "Teaching assistant in the School of Earth Sciences."],
       tools: ["Python", "HEC-RAS 2D", "2D mesh generation", "Linux / HPC", "Earth observation", "Machine learning", "Teaching"] },
     { id: "wc", short: "Warren Co.", when: "May – Aug 2025 · May – Jul 2026", where: "Bowling Green, KY", title: "GIS Technician Intern (summers 2025 and 2026)", org: "Warren County Stormwater",
@@ -1702,6 +1705,7 @@ const DATA = {
   },
 
   talks: [
+    { d: "Dec 2026", t: "Beyond Terrain: Assessing Bedrock Geology in Deep-Learning Flood Susceptibility Mapping, Eastern Kentucky", s: "AGU26, San Francisco · poster NH51D-2064 · with N.D. Gani and J. Moortgat" },
     { d: "Nov 2026", t: "Mapping Flood Susceptibility in a Confined Appalachian Watershed: Geology-Aware, Neighborhood-Based Deep Learning", s: "GIS Day 2026 · Research Commons, The Ohio State University · lightning talk" },
     { d: "Apr 2026", t: "High-resolution Machine Learning-based Flood Susceptibility Mapping in the North Fork Kentucky River Basin, Eastern Kentucky", s: "56th WKU Student Scholar Showcase · talk" },
     { d: "Dec 2025", t: "Advancing Flood Susceptibility Prediction with Deep Learning", s: "AGU25, New Orleans · poster H21Y" },
@@ -1720,7 +1724,6 @@ const DATA = {
   ],
 
   certs: [
-    { d: "Dec 2026", t: "AGU26, AGU Annual Meeting 2026", s: "attended · Moscone Center, San Francisco, 7–11 December" },
     { d: "Oct 2026", t: "Google | Ohio State partnership announcement", s: "invited guest · presented geoai-datacubes for the BuckAI Observatory" },
     { d: "Sep 2026", t: "AWS Research Day, The Ohio State University", s: "hands-on with Amazon Quick Suite and Kiro · secure cloud workflows for research" },
     { d: "Oct 2024", t: "Supervised Machine Learning: Regression and Classification · Advanced Learning Algorithms", s: "DeepLearning.AI & Stanford University" },
@@ -1752,7 +1755,7 @@ const DATA = {
     { k: ["education", "degree", "gpa", "master", "bachelor", "phd", "school", "university"], src: "§ Dataset",
       a: "B.S. Geomatics Engineering, Tribhuvan University (2023, 77.93%); M.S. Geoscience, Western Kentucky University (2026, GPA 4.0, thesis on DL flood susceptibility); Ph.D. Earth Science, The Ohio State University (2026 →, fully funded)." },
     { k: ["publish", "paper", "publication", "journal", "doi", "article"], src: "§ Publications",
-      a: "Two peer-reviewed papers. Pahari & Gani (2025), RUSLE soil loss in the North Fork Kentucky River basin, Journal of the Kentucky Academy of Science 86(1). A second paper, on geology-aware, patch-based deep learning for flood susceptibility, is accepted and in press in Discover Hazards (2026, doi:10.1007/s44475-026-00077-6), plus AGU25 and Kentucky GIS Conference abstracts." },
+      a: "Two peer-reviewed papers. Pahari & Gani (2025), RUSLE soil loss in the North Fork Kentucky River basin, Journal of the Kentucky Academy of Science 86(1). A second paper, on geology-aware, patch-based deep learning for flood susceptibility, is accepted and in press in Discover Hazards (2026, doi:10.1007/s44475-026-00077-6), plus AGU25, AGU26 and Kentucky GIS Conference abstracts." },
     { k: ["experience", "job", "intern", "work history", "employ", "stormwater", "warren"], src: "§ Training log",
       a: "Two summer internships with Warren County Stormwater as a GIS Technician Intern (2025: RTK GNSS asset inventory, SQL geodatabase, Field Maps + Arcade, Experience Builder public app; 2026: ArcGIS Enterprise data and QA/QC); two years as Graduate Teaching and Research Assistant at WKU; Geomatics Instructor in Dailekh, Nepal; now GTA and PhD researcher at Ohio State." },
     { k: ["teach", "class", "course", "student", "instruct", "lab"], src: "§ Training log",
@@ -1760,7 +1763,7 @@ const DATA = {
     { k: ["award", "honor", "prize", "outstanding", "scholarship", "grant", "fund"], src: "§ Validation set",
       a: "Outstanding Geoscience Graduate Student 2026 (WKU EEAS), a fully funded PhD at Ohio State, WKU Graduate School and EEAS travel grants ($500 each), and a merit-based scholarship from the Institute of Engineering in 2018." },
     { k: ["conference", "present", "talk", "poster", "agu", "speak", "agu26", "agu 2026", "san francisco"], src: "§ Validation set",
-      a: "In December 2026 he attended AGU26, the AGU Annual Meeting in San Francisco. His most recent talk was a lightning talk at GIS Day 2026 at the Research Commons, The Ohio State University (November 2026): \"Mapping Flood Susceptibility in a Confined Appalachian Watershed: Geology-Aware, Neighborhood-Based Deep Learning.\" Before that: poster at AGU25 in New Orleans (H21Y), a talk at the Kentucky GIS Conference 2025 in Florence, KY, presentations at the WKU Student Scholar Showcase and Data Science Day, and session moderator at KAMP and the Kentucky Stormwater Association conference." },
+      a: "Most recently, a poster at AGU26 in San Francisco (December 2026, NH51D-2064): \"Beyond Terrain: Assessing Bedrock Geology in Deep-Learning Flood Susceptibility Mapping, Eastern Kentucky.\" Before that, a lightning talk at GIS Day 2026 at the Research Commons, The Ohio State University (November 2026): \"Mapping Flood Susceptibility in a Confined Appalachian Watershed: Geology-Aware, Neighborhood-Based Deep Learning.\" Earlier: a poster at AGU25 in New Orleans (H21Y), a talk at the Kentucky GIS Conference 2025 in Florence, KY, presentations at the WKU Student Scholar Showcase and Data Science Day, and session moderator at KAMP and the Kentucky Stormwater Association conference." },
     { k: ["open source", "github", "code", "datacube", "repo", "software project"], src: "§ Open source",
       a: "geoai-datacubes (BuckAI Observatory, MIT license) retrieves imagery from 39 satellite missions through a single interface and harmonizes it into aligned datacubes. Samir is a contributor and helps maintain it. github.com/buckai-observatory/geoai-datacubes" },
     { k: ["next", "upcoming", "coming up", "future", "plans", "soon"], src: "§ Incoming", a: null },
@@ -1773,7 +1776,7 @@ const DATA = {
     { k: ["aws", "amazon", "google", "cloud", "kiro", "industry", "partnership"], src: "§ Validation set",
       a: "He attended AWS Research Day at Ohio State (September 2026), working hands-on with Amazon Quick Suite and Kiro and learning how AWS supports secure research workflows. In October 2026 he was an invited guest at the Google | Ohio State partnership announcement, where he presented geoai-datacubes on behalf of the BuckAI Observatory lab." },
     { k: ["certif", "training", "course", "deeplearning", "stanford", "program", "workshop", "event"], src: "§ Validation set",
-      a: "Most recently he attended AGU26, the AGU Annual Meeting in San Francisco (December 2026). At Ohio State: AWS Research Day (September 2026, hands-on with Amazon Quick Suite and Kiro) and the Google | Ohio State partnership announcement (October 2026, invited guest, presented geoai-datacubes). Earlier: DeepLearning.AI/Stanford Supervised Machine Learning and Advanced Learning Algorithms (2024); GNSS workshop with the University of Tokyo's CSIS and ICG (2022); DGPS and terrestrial LiDAR scanner training (2022); cloud-based satellite analysis for flood monitoring; Residential Climate Training (2021)." }
+      a: "At Ohio State: AWS Research Day (September 2026, hands-on with Amazon Quick Suite and Kiro) and the Google | Ohio State partnership announcement (October 2026, invited guest, presented geoai-datacubes). Earlier: DeepLearning.AI/Stanford Supervised Machine Learning and Advanced Learning Algorithms (2024); GNSS workshop with the University of Tokyo's CSIS and ICG (2022); DGPS and terrestrial LiDAR scanner training (2022); cloud-based satellite analysis for flood monitoring; Residential Climate Training (2021)." }
   ],
   suggestions: ["What\u2019s coming up next?", "What does he research?", "Which tools does he use?", "Where is he now?", "Has he published?", "Is he open to collaboration?", "Tell me about the field work"]
 };
